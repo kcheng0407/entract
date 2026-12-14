@@ -1,0 +1,47 @@
+{
+  "val_metrics": {
+    "average_precision": 0.02194305343873014,
+    "auprc": 0.021697455824519166,
+    "roc_auc": 0.7253917628156663,
+    "f1": 0.0,
+    "accuracy": 0.9941266470888236
+  },
+  "test_metrics": {
+    "average_precision": 0.02223970805136022,
+    "auprc": 0.02217116371909187,
+    "roc_auc": 0.7139536726340409,
+    "f1": 0.0,
+    "accuracy": 0.9932744928031343
+  },
+  "args": {
+    "dataset": "relbench",
+    "relbench_dataset": "rel-avito",
+    "relbench_task": "searchstream-click",
+    "precompute": true,
+    "lr": 0.0001,
+    "epochs": 25,
+    "batch_size": 64,
+    "channels": 128,
+    "num_layers": 2,
+    "num_heads": 4,
+    "gt_conv_type": "full",
+    "ablate": "none",
+    "gnn_pe_dim": 0,
+    "num_neighbors": 100,
+    "sample_strategy": "random_2hop",
+    "agg_level": "none",
+    "use_profile": 0,
+    "sampling_seed": 0,
+    "num_centroids": 512,
+    "ff_dropout": 0.1,
+    "attn_dropout": 0.1,
+    "weight_decay": 1e-05,
+    "max_steps_per_epoch": 35000,
+    "patience": 5,
+    "num_workers": 8,
+    "train_num_workers": 2,
+    "seed": 0,
+    "no_text_embedder": true,
+    "max_transactions": null
+  }
+}

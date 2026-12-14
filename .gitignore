@@ -1,0 +1,27 @@
+# Data is never committed; docs/datasets.md says how to obtain each dataset.
+data/
+TransXion/
+
+# New runs, token caches and logs
+runs/
+cache*/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.npy
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

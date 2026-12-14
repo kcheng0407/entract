@@ -1,0 +1,49 @@
+{
+  "val_metrics": {
+    "average_precision": 0.26377090248538543,
+    "auprc": 0.26260560996577775,
+    "roc_auc": 0.9349853946058586,
+    "f1": 0.4021124104111656,
+    "accuracy": 0.9973837717922731
+  },
+  "test_metrics": {
+    "average_precision": 0.24055409872589928,
+    "auprc": 0.23973209227790648,
+    "roc_auc": 0.9305595110922877,
+    "f1": 0.39200826730967964,
+    "accuracy": 0.9970866607024367
+  },
+  "args": {
+    "dataset": "transxion",
+    "relbench_dataset": "rel-avito",
+    "relbench_task": "searchstream-click",
+    "tune_metric": "average_precision",
+    "precompute": true,
+    "eval_only": false,
+    "lr": 0.0001,
+    "epochs": 50,
+    "batch_size": 64,
+    "channels": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "gt_conv_type": "full",
+    "ablate": "none",
+    "gnn_pe_dim": 0,
+    "num_neighbors": 100,
+    "sample_strategy": "random_2hop",
+    "agg_level": "none",
+    "use_profile": 0,
+    "sampling_seed": 0,
+    "num_centroids": 4096,
+    "ff_dropout": 0.1,
+    "attn_dropout": 0.1,
+    "weight_decay": 1e-05,
+    "max_steps_per_epoch": 50000,
+    "patience": 10,
+    "num_workers": 8,
+    "train_num_workers": 6,
+    "seed": 2,
+    "no_text_embedder": true,
+    "max_transactions": null
+  }
+}

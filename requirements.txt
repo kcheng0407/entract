@@ -1,0 +1,15 @@
+# Tested with Python 3.12 and CUDA 12.8; the pins are the tested versions.
+torch==2.11.0
+torch-geometric==2.8.0
+pytorch-frame==0.3.0
+relbench==2.1.2
+numpy==2.5.1
+pandas==3.0.3
+h5py==3.16.0
+scikit-learn==1.6.1
+sentence-transformers==5.6.0
+psutil
+tqdm
+# pyg-lib is optional but speeds up neighbor sampling. Install the wheel matching
+# your torch/CUDA build from https://data.pyg.org/whl/ , e.g.
+#   pip install pyg-lib -f https://data.pyg.org/whl/torch-2.11.0+cu128.html

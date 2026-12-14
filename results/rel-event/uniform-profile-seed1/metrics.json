@@ -1,0 +1,45 @@
+{
+  "val_metrics": {
+    "r2": 0.05273652780195337,
+    "mae": 0.2361986608393916,
+    "rmse": 0.5101392655237833
+  },
+  "test_metrics": {
+    "r2": 0.06354820947041673,
+    "mae": 0.2378752330989711,
+    "rmse": 0.62165071998483
+  },
+  "args": {
+    "dataset": "relbench",
+    "relbench_dataset": "rel-event",
+    "relbench_task": "user-attendance",
+    "tune_metric": "",
+    "precompute": true,
+    "eval_only": false,
+    "lr": 0.0001,
+    "epochs": 50,
+    "batch_size": 64,
+    "channels": 128,
+    "num_layers": 2,
+    "num_heads": 4,
+    "gt_conv_type": "full",
+    "ablate": "none",
+    "gnn_pe_dim": 0,
+    "num_neighbors": 100,
+    "sample_strategy": "random_2hop_profile",
+    "agg_level": "none",
+    "use_profile": 1,
+    "sampling_seed": 0,
+    "num_centroids": 512,
+    "ff_dropout": 0.1,
+    "attn_dropout": 0.1,
+    "weight_decay": 1e-05,
+    "max_steps_per_epoch": 200000,
+    "patience": 10,
+    "num_workers": 4,
+    "train_num_workers": 2,
+    "seed": 1,
+    "no_text_embedder": true,
+    "max_transactions": null
+  }
+}
